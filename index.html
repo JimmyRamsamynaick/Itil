@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion des Incidents - Proposition ITSM</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-tools"></i>
+                <span>ITSM Support</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#justification">Justification</a></li>
+                <li><a href="#criteres">Critères</a></li>
+                <li><a href="#processus">Processus</a></li>
+                <li><a href="#priorites">Priorités</a></li>
+                <li><a href="#categories">Catégories</a></li>
+                <li><a href="#indicateurs">Indicateurs</a></li>
+                <li><a href="#exemple">Exemple</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Modernisation de la Gestion des Incidents</h1>
+            <p>Proposition d'implémentation d'un outil ITSM pour optimiser notre support technique</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">40</span>
+                    <span class="stat-label">incidents/jour</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">800</span>
+                    <span class="stat-label">appels/mois</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">directions</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Justification Section -->
+    <section id="justification" class="section">
+        <div class="container">
+            <h2><i class="fas fa-exclamation-triangle"></i> Pourquoi améliorer notre gestion des incidents ?</h2>
+            <div class="grid">
+                <div class="card problem">
+                    <h3>Problèmes actuels</h3>
+                    <ul>
+                        <li><i class="fas fa-times"></i> Aucun outil de traçabilité</li>
+                        <li><i class="fas fa-times"></i> Perte d'informations</li>
+                        <li><i class="fas fa-times"></i> Temps de résolution non maîtrisés</li>
+                        <li><i class="fas fa-times"></i> Pas de suivi des récurrences</li>
+                        <li><i class="fas fa-times"></i> Difficultés de reporting</li>
+                    </ul>
+                </div>
+                <div class="card solution">
+                    <h3>Bénéfices attendus</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Traçabilité complète des incidents</li>
+                        <li><i class="fas fa-check"></i> Amélioration des délais de résolution</li>
+                        <li><i class="fas fa-check"></i> Meilleure satisfaction client</li>
+                        <li><i class="fas fa-check"></i> Optimisation des ressources</li>
+                        <li><i class="fas fa-check"></i> Reporting automatisé</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Critères Section -->
+    <section id="criteres" class="section alt-bg">
+        <div class="container">
+            <h2><i class="fas fa-list-check"></i> Critères de choix de l'outil ITSM</h2>
+            <div class="criteria-grid">
+                <div class="criteria-card">
+                    <i class="fas fa-ticket-alt"></i>
+                    <h3>Gestion des tickets</h3>
+                    <p>Création, modification, suivi et clôture des incidents avec historique complet</p>
+                </div>
+                <div class="criteria-card">
+                    <i class="fas fa-layer-group"></i>
+                    <h3>Catégorisation</h3>
+                    <p>Classification par type, urgence, impact et département</p>
+                </div>
+                <div class="criteria-card">
+                    <i class="fas fa-route"></i>
+                    <h3>Workflow</h3>
+                    <p>Routage automatique et règles d'escalade configurables</p>
+                </div>
+                <div class="criteria-card">
+                    <i class="fas fa-bell"></i>
+                    <h3>Notifications</h3>
+                    <p>Alertes email/SMS automatiques selon les SLA</p>
+                </div>
+                <div class="criteria-card">
+                    <i class="fas fa-chart-bar"></i>
+                    <h3>Reporting</h3>
+                    <p>Tableaux de bord et rapports personnalisables</p>
+                </div>
+                <div class="criteria-card">
+                    <i class="fas fa-database"></i>
+                    <h3>Base de connaissances</h3>
+                    <p>Gestion des solutions et procédures de résolution</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Processus Section -->
+    <section id="processus" class="section">
+        <div class="container">
+            <h2><i class="fas fa-project-diagram"></i> Processus de gestion des incidents</h2>
+            <div class="process-info">
+                <p>Le processus ci-dessous illustre le flux complet de traitement d'un incident, depuis sa déclaration jusqu'à sa résolution :</p>
+                <div class="process-diagram">
+                    <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Titre -->
+                        <text x="600" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#2563eb">Processus de Gestion des Incidents ITSM</text>
+                        
+                        <!-- Déclencheurs -->
+                        <rect x="20" y="80" width="120" height="50" rx="5" fill="#e1f5fe" stroke="#01579b" stroke-width="2"/>
+                        <text x="80" y="100" text-anchor="middle" font-size="12" fill="#01579b">Utilisateur</text>
+                        <text x="80" y="115" text-anchor="middle" font-size="12" fill="#01579b">(Téléphone)</text>
+                        
+                        <rect x="20" y="150" width="120" height="50" rx="5" fill="#e1f5fe" stroke="#01579b" stroke-width="2"/>
+                        <text x="80" y="170" text-anchor="middle" font-size="12" fill="#01579b">Email</text>
+                        <text x="80" y="185" text-anchor="middle" font-size="12" fill="#01579b">(Support)</text>
+                        
+                        <rect x="20" y="220" width="120" height="50" rx="5" fill="#e1f5fe" stroke="#01579b" stroke-width="2"/>
+                        <text x="80" y="240" text-anchor="middle" font-size="12" fill="#01579b">Portail</text>
+                        <text x="80" y="255" text-anchor="middle" font-size="12" fill="#01579b">Self-Service</text>
+                        
+                        <rect x="20" y="290" width="120" height="50" rx="5" fill="#e1f5fe" stroke="#01579b" stroke-width="2"/>
+                        <text x="80" y="310" text-anchor="middle" font-size="12" fill="#01579b">Supervision</text>
+                        <text x="80" y="325" text-anchor="middle" font-size="12" fill="#01579b">Automatique</text>
+                        
+                        <!-- Étape 1: Détection -->
+                        <rect x="180" y="150" width="160" height="100" rx="5" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+                        <text x="260" y="170" text-anchor="middle" font-size="14" font-weight="bold" fill="#e65100">1. DÉTECTION &amp;</text>
+                        <text x="260" y="185" text-anchor="middle" font-size="14" font-weight="bold" fill="#e65100">ENREGISTREMENT</text>
+                        <text x="190" y="205" font-size="11" fill="#e65100">• Création du ticket</text>
+                        <text x="190" y="220" font-size="11" fill="#e65100">• Attribution numéro unique</text>
+                        <text x="190" y="235" font-size="11" fill="#e65100">• Horodatage</text>
+                        
+                        <!-- Étape 2: Qualification -->
+                        <rect x="380" y="150" width="160" height="100" rx="5" fill="#f3e5f5" stroke="#7b1fa2" stroke-width="2"/>
+                        <text x="460" y="170" text-anchor="middle" font-size="14" font-weight="bold" fill="#7b1fa2">2. QUALIFICATION &amp;</text>
+                        <text x="460" y="185" text-anchor="middle" font-size="14" font-weight="bold" fill="#7b1fa2">CATÉGORISATION</text>
+                        <text x="390" y="205" font-size="11" fill="#7b1fa2">• Classification par catégorie</text>
+                        <text x="390" y="220" font-size="11" fill="#7b1fa2">• Évaluation Impact/Urgence</text>
+                        <text x="390" y="235" font-size="11" fill="#7b1fa2">• Détermination priorité</text>
+                        
+                        <!-- Étape 3: Investigation -->
+                        <rect x="580" y="150" width="160" height="100" rx="5" fill="#e8f5e8" stroke="#2e7d32" stroke-width="2"/>
+                        <text x="660" y="170" text-anchor="middle" font-size="14" font-weight="bold" fill="#2e7d32">3. INVESTIGATION &amp;</text>
+                        <text x="660" y="185" text-anchor="middle" font-size="14" font-weight="bold" fill="#2e7d32">DIAGNOSTIC</text>
+                        <text x="590" y="205" font-size="11" fill="#2e7d32">• Analyse technique</text>
+                        <text x="590" y="220" font-size="11" fill="#2e7d32">• Recherche base connaissances</text>
+                        <text x="590" y="235" font-size="11" fill="#2e7d32">• Tests et vérifications</text>
+                        
+                        <!-- Décision -->
+                        <polygon points="660,300 710,320 660,340 610,320" fill="#fff9c4" stroke="#f57f17" stroke-width="2"/>
+                        <text x="660" y="315" text-anchor="middle" font-size="12" fill="#f57f17">Résolution</text>
+                        <text x="660" y="330" text-anchor="middle" font-size="12" fill="#f57f17">possible?</text>
+                        
+                        <!-- Escalade -->
+                        <rect x="780" y="150" width="160" height="80" rx="5" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+                        <text x="860" y="170" text-anchor="middle" font-size="14" font-weight="bold" fill="#c62828">ESCALADE</text>
+                        <text x="860" y="185" text-anchor="middle" font-size="14" font-weight="bold" fill="#c62828">FONCTIONNELLE</text>
+                        <text x="790" y="205" font-size="11" fill="#c62828">• Transfert vers N2/N3</text>
+                        <text x="790" y="220" font-size="11" fill="#c62828">• Expertise approfondie</text>
+                        
+                        <!-- Étape 4: Résolution -->
+                        <rect x="380" y="400" width="160" height="100" rx="5" fill="#e3f2fd" stroke="#1976d2" stroke-width="2"/>
+                        <text x="460" y="420" text-anchor="middle" font-size="14" font-weight="bold" fill="#1976d2">4. RÉSOLUTION</text>
+                        <text x="390" y="445" font-size="11" fill="#1976d2">• Application solution</text>
+                        <text x="390" y="460" font-size="11" fill="#1976d2">• Tests de validation</text>
+                        <text x="390" y="475" font-size="11" fill="#1976d2">• Documentation actions</text>
+                        <text x="390" y="490" font-size="11" fill="#1976d2">• Mise à jour ticket</text>
+                        
+                        <!-- Étape 5: Validation -->
+                        <rect x="180" y="400" width="160" height="100" rx="5" fill="#f1f8e9" stroke="#558b2f" stroke-width="2"/>
+                        <text x="260" y="420" text-anchor="middle" font-size="14" font-weight="bold" fill="#558b2f">5. VALIDATION &amp;</text>
+                        <text x="260" y="435" text-anchor="middle" font-size="14" font-weight="bold" fill="#558b2f">CLÔTURE</text>
+                        <text x="190" y="455" font-size="11" fill="#558b2f">• Confirmation utilisateur</text>
+                        <text x="190" y="470" font-size="11" fill="#558b2f">• Satisfaction client</text>
+                        <text x="190" y="485" font-size="11" fill="#558b2f">• Clôture définitive</text>
+                        
+                        <!-- Incident Fermé -->
+                        <rect x="20" y="550" width="140" height="80" rx="5" fill="#e8f5e8" stroke="#2e7d32" stroke-width="2"/>
+                        <text x="90" y="570" text-anchor="middle" font-size="14" font-weight="bold" fill="#2e7d32">INCIDENT FERMÉ</text>
+                        <text x="30" y="590" font-size="11" fill="#2e7d32">• Statut: Résolu</text>
+                        <text x="30" y="605" font-size="11" fill="#2e7d32">• Archivage</text>
+                        <text x="30" y="620" font-size="11" fill="#2e7d32">• Reporting</text>
+                        
+                        <!-- Flèches -->
+                        <!-- Déclencheurs vers Étape 1 -->
+                        <line x1="140" y1="105" x2="180" y2="180" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        <line x1="140" y1="175" x2="180" y2="190" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        <line x1="140" y1="245" x2="180" y2="210" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        <line x1="140" y1="315" x2="180" y2="230" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        
+                        <!-- Flux principal -->
+                        <line x1="340" y1="200" x2="380" y2="200" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        <line x1="540" y1="200" x2="580" y2="200" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        <line x1="660" y1="250" x2="660" y2="300" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        
+                        <!-- Décision vers résolution -->
+                        <line x1="610" y1="320" x2="540" y2="400" stroke="#2e7d32" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        <text x="570" y="350" font-size="12" font-weight="bold" fill="#2e7d32">OUI</text>
+                        
+                        <!-- Décision vers escalade -->
+                        <line x1="710" y1="320" x2="780" y2="200" stroke="#c62828" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        <text x="750" y="250" font-size="12" font-weight="bold" fill="#c62828">NON</text>
+                        
+                        <!-- Résolution vers validation -->
+                        <line x1="380" y1="450" x2="340" y2="450" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        
+                        <!-- Validation vers fermé -->
+                        <line x1="180" y1="450" x2="160" y2="580" stroke="#2e7d32" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        
+                        <!-- Définition des flèches -->
+                        <defs>
+                            <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                                <polygon points="0 0, 10 3.5, 0 7" fill="#666"/>
+                            </marker>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Priorités Section -->
+    <section id="priorites" class="section alt-bg">
+        <div class="container">
+            <h2><i class="fas fa-sort-amount-down"></i> Matrice de priorités</h2>
+            <div class="priority-matrix">
+                <table class="matrix-table">
+                    <thead>
+                        <tr>
+                            <th rowspan="2">IMPACT</th>
+                            <th colspan="4">URGENCE</th>
+                        </tr>
+                        <tr>
+                            <th>Critique</th>
+                            <th>Élevée</th>
+                            <th>Moyenne</th>
+                            <th>Faible</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="impact-label">Très élevé</td>
+                            <td class="priority critical">P1 - Critique</td>
+                            <td class="priority high">P2 - Élevée</td>
+                            <td class="priority medium">P3 - Moyenne</td>
+                            <td class="priority low">P4 - Faible</td>
+                        </tr>
+                        <tr>
+                            <td class="impact-label">Élevé</td>
+                            <td class="priority high">P2 - Élevée</td>
+                            <td class="priority medium">P3 - Moyenne</td>
+                            <td class="priority medium">P3 - Moyenne</td>
+                            <td class="priority low">P4 - Faible</td>
+                        </tr>
+                        <tr>
+                            <td class="impact-label">Moyen</td>
+                            <td class="priority medium">P3 - Moyenne</td>
+                            <td class="priority medium">P3 - Moyenne</td>
+                            <td class="priority low">P4 - Faible</td>
+                            <td class="priority low">P4 - Faible</td>
+                        </tr>
+                        <tr>
+                            <td class="impact-label">Faible</td>
+                            <td class="priority low">P4 - Faible</td>
+                            <td class="priority low">P4 - Faible</td>
+                            <td class="priority low">P4 - Faible</td>
+                            <td class="priority low">P4 - Faible</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="priority-legend">
+                <div class="legend-item">
+                    <span class="legend-color critical"></span>
+                    <span>P1 - Critique : Résolution < 2h</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color high"></span>
+                    <span>P2 - Élevée : Résolution < 4h</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color medium"></span>
+                    <span>P3 - Moyenne : Résolution < 24h</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color low"></span>
+                    <span>P4 - Faible : Résolution < 72h</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catégories Section -->
+    <section id="categories" class="section">
+        <div class="container">
+            <h2><i class="fas fa-tags"></i> Catégories d'incidents</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <i class="fas fa-laptop"></i>
+                    <h3>Matériel</h3>
+                    <ul>
+                        <li>Ordinateurs/Portables</li>
+                        <li>Imprimantes</li>
+                        <li>Téléphonie</li>
+                        <li>Équipements réseau</li>
+                    </ul>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Applications Métiers</h3>
+                    <ul>
+                        <li>ERP/CRM</li>
+                        <li>Paie & RH</li>
+                        <li>Comptabilité</li>
+                        <li>Applications web</li>
+                    </ul>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-network-wired"></i>
+                    <h3>Réseau & Connectivité</h3>
+                    <ul>
+                        <li>Accès Internet</li>
+                        <li>VPN</li>
+                        <li>WiFi</li>
+                        <li>Serveurs</li>
+                    </ul>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-user-cog"></i>
+                    <h3>Accès & Sécurité</h3>
+                    <ul>
+                        <li>Comptes utilisateurs</li>
+                        <li>Mots de passe</li>
+                        <li>Droits d'accès</li>
+                        <li>Antivirus</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Indicateurs Section -->
+    <section id="indicateurs" class="section alt-bg">
+        <div class="container">
+            <h2><i class="fas fa-chart-line"></i> Indicateurs de performance</h2>
+            <div class="kpi-grid">
+                <div class="kpi-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Temps de résolution</h3>
+                    <div class="kpi-value">4.2h</div>
+                    <p>Temps moyen de résolution des incidents</p>
+                </div>
+                <div class="kpi-card">
+                    <i class="fas fa-percentage"></i>
+                    <h3>Taux de résolution</h3>
+                    <div class="kpi-value">94%</div>
+                    <p>Incidents résolus dans les SLA</p>
+                </div>
+                <div class="kpi-card">
+                    <i class="fas fa-redo"></i>
+                    <h3>Taux de récurrence</h3>
+                    <div class="kpi-value">12%</div>
+                    <p>Incidents rouverts ou récurrents</p>
+                </div>
+                <div class="kpi-card">
+                    <i class="fas fa-smile"></i>
+                    <h3>Satisfaction</h3>
+                    <div class="kpi-value">8.3/10</div>
+                    <p>Note moyenne de satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exemple Section -->
+    <section id="exemple" class="section">
+        <div class="container">
+            <h2><i class="fas fa-route"></i> Exemple de traitement d'incident</h2>
+            <div class="example-scenario">
+                <h3>Scénario : Panne d'imprimante en Direction RH</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker">1</div>
+                        <div class="timeline-content">
+                            <h4>Déclaration</h4>
+                            <p><strong>9h00</strong> - Marie (RH) signale que l'imprimante HP LaserJet ne fonctionne plus</p>
+                            <small>Canal : Téléphone | Urgence : Moyenne | Impact : Élevé</small>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">2</div>
+                        <div class="timeline-content">
+                            <h4>Enregistrement & Catégorisation</h4>
+                            <p><strong>9h05</strong> - Création du ticket INC-2024-001234</p>
+                            <small>Catégorie : Matériel > Imprimantes | Priorité : P3 | Assigné à : Jean D.</small>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">3</div>
+                        <div class="timeline-content">
+                            <h4>Diagnostic initial</h4>
+                            <p><strong>9h15</strong> - Vérification à distance : bourrage papier détecté</p>
+                            <small>Actions : Tentative de déblocage à distance, guidage utilisateur</small>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">4</div>
+                        <div class="timeline-content">
+                            <h4>Intervention sur site</h4>
+                            <p><strong>10h30</strong> - Déplacement sur site, remplacement du bac papier défectueux</p>
+                            <small>Solution : Pièce de rechange installée, test de fonctionnement OK</small>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">5</div>
+                        <div class="timeline-content">
+                            <h4>Résolution & Clôture</h4>
+                            <p><strong>11h00</strong> - Validation utilisateur, mise à jour base de connaissances</p>
+                            <small>Statut : Résolu | Temps total : 2h | Satisfaction : 9/10</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Équipe Support ITSM</h3>
+                    <p>Modernisation de la gestion des incidents pour une meilleure efficacité</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Départements concernés</h3>
+                    <ul>
+                        <li>Direction des Ressources Humaines</li>
+                        <li>Direction Administrative et Financière</li>
+                        <li>Direction Logistique</li>
+                        <li>Direction des Achats</li>
+                        <li>Direction des Ventes</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Équipe Support - Tous droits réservés</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
